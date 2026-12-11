@@ -126,7 +126,7 @@
   /* ---------- hero slider (home): slides are editable image blocks; controls are built here ---------- */
   (function () {
     var hs = $('.hs'); if (!hs) return;
-    var DUR = 5000, FADE = 1200;
+    var DUR = 3000, FADE = 1200;
     var frame = hs.closest('.hero-frame') || hs, track = $('.hs-track', hs) || hs;
     var slides = $$('.hs-slide', hs); if (!slides.length) return;
     var labelOf = function (s, k) { var c = $('figcaption', s); return c ? c.textContent.trim() : String(k + 1); };
